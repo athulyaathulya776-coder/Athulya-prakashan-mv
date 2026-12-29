@@ -20,8 +20,8 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 
 When I'm not working with data, I enjoy travelling to new places. I love the "aha!" moment when data reveals something new and useful.
 
-Athulya -->
-### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io
+portfolio link : https://drive.google.com/drive/folders/1QZBGa5TljLdayXjXCrPUfQVCRMxFHvG5?usp=sharing
+
 
 ## 🔭 What I'm Currently Working On
 
@@ -62,7 +62,7 @@ Aspiring Data Analyst and Business Analyst passionate about transforming data in
 ## 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/athulya-prakashan-m-v-38189b37b
-- GitHub: [Your GitHub profile URL]
+- GitHub: https://github.com/athulyaathulya776-coder
 
 ## 🛠️ Technical Skillset
 
