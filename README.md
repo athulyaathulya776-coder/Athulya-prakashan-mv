@@ -25,18 +25,119 @@ When I'm not working with data, I enjoy travelling to new places. I love the "ah
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
-- **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
-- **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.]
+## 🔭 What I'm Currently Working On
 
-## 🌱 Currently Learning 
+- Healthcare Data Analytics using SQL, Excel and Power BI.
+- Railway Data Analytics using Excel, SQL and Power BI.
+- Developing interactive dashboards and generating business insights.
 
-- [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
-- [Another skill, e.g., Cloud data warehousing with Google BigQuery.]
+## 🌱 Currently Learning
+
+- Python for Data Analytics (Pandas, NumPy).
+- Advanced SQL and data analysis techniques.
+- Business Intelligence and data visualization.
 
 ## 🛠️ Technical Skillset
 
-<!-- This section uses Shields.io badges. You can customize them or create your own!-->
+**Data Analysis & Visualization**
+- Microsoft Excel
+- SQL
+- Power BI
+- Tableau
+
+**Programming & Analytics**
+- Python
+- Pandas
+- NumPy
+- Statistics
+
+**Business Analysis**
+- Business Requirements Analysis
+- KPI Analysis
+- Data Interpretation
+- Problem Solving
+
+## 🎯 Career Objective
+
+Aspiring Data Analyst and Business Analyst passionate about transforming data into meaningful business insights. Eager to apply analytical, technical and problem-solving skills in a professional environment.
+
+## 📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn profile URL]
+- GitHub: [Your GitHub profile URL]
+## 🌱 Currently Learning 
+## 🔭 What I'm Currently Working On
+
+- Healthcare Data Analytics using SQL, Excel and Power BI.
+- Railway Data Analytics using Excel, SQL and Power BI.
+- Developing interactive dashboards and generating business insights.
+
+## 🌱 Currently Learning
+
+- Python for Data Analytics (Pandas, NumPy).
+- Advanced SQL and data analysis techniques.
+- Business Intelligence and data visualization.
+
+## 🛠️ Technical Skillset
+
+**Data Analysis & Visualization**
+- Microsoft Excel
+- SQL
+- Power BI
+- Tableau
+
+**Programming & Analytics**
+- Python
+- Pandas
+- NumPy
+- Statistics
+
+**Business Analysis**
+- Business Requirements Analysis
+- KPI Analysis
+- Data Interpretation
+- Problem Solving
+
+## 🎯 Career Objective
+
+Aspiring Data Analyst and Business Analyst passionate about transforming data into meaningful business insights. Eager to apply analytical, technical and problem-solving skills in a professional environment.
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/athulya-prakashan-m-v-38189b37b
+- GitHub: [Your GitHub profile URL]
+
+## 🛠️ Technical Skillset
+
+Data Analysis & Visualization
+
+Microsoft Excel
+
+SQL
+
+Power BI
+
+Tableau
+
+Programming & Analytics
+
+Python
+
+Pandas
+
+NumPy
+
+Statistics
+
+Business Analysis
+
+Business Requirements Analysis
+
+KPI Analysis
+
+Data Interpretation
+
+Problem Solving
 
 #### Data Analysis & Visualization
 <p>
