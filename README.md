@@ -20,10 +20,8 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 
 When I'm not working with data, I enjoy travelling to new places. I love the "aha!" moment when data reveals something new and useful.
 
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
-      
-## 🔭 What I'm Currently Working On 
+Athulya -->
+### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io
 
 ## 🔭 What I'm Currently Working On
 
@@ -59,48 +57,7 @@ When I'm not working with data, I enjoy travelling to new places. I love the "ah
 
 ## 🎯 Career Objective
 
-Aspiring Data Analyst and Business Analyst passionate about transforming data into meaningful business insights. Eager to apply analytical, technical and problem-solving skills in a professional environment.
-
-## 📫 Connect With Me
-
-- LinkedIn: [Add your LinkedIn profile URL]
-- GitHub: [Your GitHub profile URL]
-## 🌱 Currently Learning 
-## 🔭 What I'm Currently Working On
-
-- Healthcare Data Analytics using SQL, Excel and Power BI.
-- Railway Data Analytics using Excel, SQL and Power BI.
-- Developing interactive dashboards and generating business insights.
-
-## 🌱 Currently Learning
-
-- Python for Data Analytics (Pandas, NumPy).
-- Advanced SQL and data analysis techniques.
-- Business Intelligence and data visualization.
-
-## 🛠️ Technical Skillset
-
-**Data Analysis & Visualization**
-- Microsoft Excel
-- SQL
-- Power BI
-- Tableau
-
-**Programming & Analytics**
-- Python
-- Pandas
-- NumPy
-- Statistics
-
-**Business Analysis**
-- Business Requirements Analysis
-- KPI Analysis
-- Data Interpretation
-- Problem Solving
-
-## 🎯 Career Objective
-
-Aspiring Data Analyst and Business Analyst passionate about transforming data into meaningful business insights. Eager to apply analytical, technical and problem-solving skills in a professional environment.
+Aspiring Data Analyst and Business Analyst passionate about transforming data into meaningful business insights. Eager to apply analytical, technical and problem-solving skills in a professional environment
 
 ## 📫 Connect With Me
 
